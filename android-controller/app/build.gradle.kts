@@ -19,11 +19,11 @@ fun localProp(key: String): String {
 }
 
 android {
-    namespace = "com.stagedeck.controller"
+    namespace = "com.stagedeck.agasty"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.stagedeck.controller"
+        applicationId = "com.stagedeck.agasty"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

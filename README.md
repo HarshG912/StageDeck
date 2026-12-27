@@ -24,7 +24,7 @@ Serverless 6-digit code presentation launcher & phone remote built with **Supaba
   src/
 /android-controller/
   local.properties.example
-  app/src/main/java/com/stagedeck/controller/
+  app/src/main/java/com/stagedeck/agasty/
 ```
 
 ---

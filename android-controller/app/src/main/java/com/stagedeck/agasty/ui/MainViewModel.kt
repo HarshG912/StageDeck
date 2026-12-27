@@ -1,17 +1,17 @@
-package com.stagedeck.controller.ui
+package com.stagedeck.agasty.ui
 
 import android.app.Application
 import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.stagedeck.controller.data.ActiveSessionInfo
-import com.stagedeck.controller.data.LocalNotesStore
-import com.stagedeck.controller.data.NotesParser
-import com.stagedeck.controller.data.NotesTtsController
-import com.stagedeck.controller.data.PdfConverter
-import com.stagedeck.controller.data.SupabaseRepository
-import com.stagedeck.controller.data.TalkTimerReducer
-import com.stagedeck.controller.data.TalkTimerState
+import com.stagedeck.agasty.data.ActiveSessionInfo
+import com.stagedeck.agasty.data.LocalNotesStore
+import com.stagedeck.agasty.data.NotesParser
+import com.stagedeck.agasty.data.NotesTtsController
+import com.stagedeck.agasty.data.PdfConverter
+import com.stagedeck.agasty.data.SupabaseRepository
+import com.stagedeck.agasty.data.TalkTimerReducer
+import com.stagedeck.agasty.data.TalkTimerState
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow

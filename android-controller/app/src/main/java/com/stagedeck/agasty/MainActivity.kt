@@ -1,4 +1,4 @@
-package com.stagedeck.controller
+package com.stagedeck.agasty
 
 import android.content.Intent
 import android.net.Uri
@@ -14,12 +14,12 @@ import androidx.activity.viewModels
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.core.content.IntentCompat
-import com.stagedeck.controller.ui.HomeUploadScreen
-import com.stagedeck.controller.ui.MainViewModel
-import com.stagedeck.controller.ui.ProcessingScreen
-import com.stagedeck.controller.ui.RemoteControlScreen
-import com.stagedeck.controller.ui.StageScreen
-import com.stagedeck.controller.ui.theme.StageDeckTheme
+import com.stagedeck.agasty.ui.HomeUploadScreen
+import com.stagedeck.agasty.ui.MainViewModel
+import com.stagedeck.agasty.ui.ProcessingScreen
+import com.stagedeck.agasty.ui.RemoteControlScreen
+import com.stagedeck.agasty.ui.StageScreen
+import com.stagedeck.agasty.ui.theme.StageDeckTheme
 
 class MainActivity : ComponentActivity() {
     private val viewModel: MainViewModel by viewModels()

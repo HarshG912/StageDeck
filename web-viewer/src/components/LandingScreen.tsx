@@ -198,10 +198,10 @@ export function LandingScreen({ onSessionJoined }: LandingScreenProps) {
         <div className="flex flex-col items-center text-center mb-10">
           <img
             src="/favicon.svg"
-            alt="StageDeck logo"
+            alt="Presentation Deck logo"
             className="h-14 w-14 rounded-2xl mb-5 shadow-lg shadow-black/60"
           />
-          <h1 className="text-2xl font-semibold tracking-tight text-white">StageDeck</h1>
+          <h1 className="text-2xl font-semibold tracking-tight text-white">Presentation Deck</h1>
           <p className="text-sm text-zinc-400 mt-2">
             Enter the 6-digit session code shown on your phone remote.
           </p>

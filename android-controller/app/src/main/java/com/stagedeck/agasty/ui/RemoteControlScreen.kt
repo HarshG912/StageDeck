@@ -1,4 +1,4 @@
-package com.stagedeck.controller.ui
+package com.stagedeck.agasty.ui
 
 import android.app.Activity
 import android.graphics.BitmapFactory
@@ -71,16 +71,16 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.stagedeck.controller.data.ActiveSessionInfo
-import com.stagedeck.controller.data.TimerUrgency
-import com.stagedeck.controller.ui.theme.StageAmber
-import com.stagedeck.controller.ui.theme.StageBlack
-import com.stagedeck.controller.ui.theme.StageBorder
-import com.stagedeck.controller.ui.theme.StageEmerald
-import com.stagedeck.controller.ui.theme.StageRed
-import com.stagedeck.controller.ui.theme.StageSurface
-import com.stagedeck.controller.ui.theme.StageSurfaceElevated
-import com.stagedeck.controller.ui.theme.StageTextSecondary
+import com.stagedeck.agasty.data.ActiveSessionInfo
+import com.stagedeck.agasty.data.TimerUrgency
+import com.stagedeck.agasty.ui.theme.StageAmber
+import com.stagedeck.agasty.ui.theme.StageBlack
+import com.stagedeck.agasty.ui.theme.StageBorder
+import com.stagedeck.agasty.ui.theme.StageEmerald
+import com.stagedeck.agasty.ui.theme.StageRed
+import com.stagedeck.agasty.ui.theme.StageSurface
+import com.stagedeck.agasty.ui.theme.StageSurfaceElevated
+import com.stagedeck.agasty.ui.theme.StageTextSecondary
 import java.io.File
 
 @Composable
@@ -104,6 +104,7 @@ fun RemoteControlScreen(
     var showEndDialog by remember { mutableStateOf(false) }
     var showEditNoteDialog by remember { mutableStateOf(false) }
     var copiedFeedback by remember { mutableStateOf(false) }
+    var copiedUrlFeedback by remember { mutableStateOf(false) }
 
     // Keep presenter's phone awake on stage
     DisposableEffect(context) {
@@ -238,6 +239,46 @@ fun RemoteControlScreen(
                                 )
                             }
                         }
+                    }
+                }
+            }
+
+            // Desktop Stage Viewer instruction banner
+            Card(
+                colors = CardDefaults.cardColors(containerColor = StageEmerald.copy(alpha = 0.08f)),
+                border = BorderStroke(1.dp, StageEmerald.copy(alpha = 0.3f)),
+                shape = RoundedCornerShape(12.dp),
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 12.dp, vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                ) {
+                    Text(
+                        text = if (copiedUrlFeedback) {
+                            "Copied https://deck.agasty.cloud to clipboard"
+                        } else {
+                            "Open deck.agasty.cloud in desktop browser & enter ${session.code}"
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = StageEmerald,
+                        fontWeight = FontWeight.Medium,
+                        modifier = Modifier.weight(1f),
+                    )
+                    TextButton(
+                        onClick = {
+                            clipboard.setText(AnnotatedString("https://deck.agasty.cloud"))
+                            copiedUrlFeedback = true
+                        },
+                    ) {
+                        Text(
+                            text = if (copiedUrlFeedback) "Copied" else "Copy URL",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = StageEmerald,
+                            fontWeight = FontWeight.Bold,
+                        )
                     }
                 }
             }

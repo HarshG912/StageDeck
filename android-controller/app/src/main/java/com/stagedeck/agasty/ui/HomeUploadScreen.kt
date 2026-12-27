@@ -1,4 +1,4 @@
-package com.stagedeck.controller.ui
+package com.stagedeck.agasty.ui
 
 import android.content.Intent
 import android.net.Uri
@@ -58,14 +58,14 @@ import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import com.stagedeck.controller.data.ScriptPromptTemplate
-import com.stagedeck.controller.ui.theme.StageAmber
-import com.stagedeck.controller.ui.theme.StageBorder
-import com.stagedeck.controller.ui.theme.StageEmerald
-import com.stagedeck.controller.ui.theme.StageRed
-import com.stagedeck.controller.ui.theme.StageSurface
-import com.stagedeck.controller.ui.theme.StageSurfaceElevated
-import com.stagedeck.controller.ui.theme.StageTextSecondary
+import com.stagedeck.agasty.data.ScriptPromptTemplate
+import com.stagedeck.agasty.ui.theme.StageAmber
+import com.stagedeck.agasty.ui.theme.StageBorder
+import com.stagedeck.agasty.ui.theme.StageEmerald
+import com.stagedeck.agasty.ui.theme.StageRed
+import com.stagedeck.agasty.ui.theme.StageSurface
+import com.stagedeck.agasty.ui.theme.StageSurfaceElevated
+import com.stagedeck.agasty.ui.theme.StageTextSecondary
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -114,14 +114,19 @@ fun HomeUploadScreen(
             // Header
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(
-                    text = "StageDeck",
+                    text = "Presentation Deck",
                     style = MaterialTheme.typography.headlineMedium,
                     fontWeight = FontWeight.Bold,
                 )
                 Text(
-                    text = "Serverless 6-digit presentation launcher & phone remote",
+                    text = "Wireless 6-digit presentation launcher & phone remote",
                     style = MaterialTheme.typography.bodyMedium,
                     color = StageTextSecondary,
+                )
+                Text(
+                    text = "Open deck.agasty.cloud in your desktop browser to present online.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = StageEmerald,
                 )
             }
 
@@ -182,7 +187,7 @@ fun HomeUploadScreen(
                                 text = if (state.selectedPdfName != null) {
                                     "${state.selectedPdfName} • ${state.selectedPageCount ?: "?"} slides"
                                 } else {
-                                    "Converted on-device • or Share → StageDeck as PDF from PowerPoint/Slides"
+                                    "Converted on-device • or Share → Presentation Deck as PDF from PowerPoint/Slides"
                                 },
                                 style = MaterialTheme.typography.bodySmall,
                                 color = if (state.selectedPdfName != null) StageEmerald else StageTextSecondary,
@@ -454,8 +459,8 @@ fun HomeUploadScreen(
             title = { Text("Export PPTX as PDF First") },
             text = {
                 Text(
-                    "StageDeck renders slides directly via Android's native PDF engine to keep the app lean and private.\n\n" +
-                        "In PowerPoint or Google Slides, tap Share / Export -> Send as PDF -> StageDeck (or Save as PDF and select it here).",
+                    "Presentation Deck renders slides directly via Android's native PDF engine to keep the app lean and private.\n\n" +
+                        "In PowerPoint or Google Slides, tap Share / Export -> Send as PDF -> Presentation Deck (or Save as PDF and select it here).",
                 )
             },
             confirmButton = {

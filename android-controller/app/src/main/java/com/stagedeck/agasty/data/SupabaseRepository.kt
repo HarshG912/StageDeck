@@ -1,6 +1,6 @@
-package com.stagedeck.controller.data
+package com.stagedeck.agasty.data
 
-import com.stagedeck.controller.BuildConfig
+import com.stagedeck.agasty.BuildConfig
 import io.github.jan.supabase.SupabaseClient
 import io.github.jan.supabase.createSupabaseClient
 import io.github.jan.supabase.functions.Functions

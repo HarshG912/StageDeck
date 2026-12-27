@@ -1,4 +1,4 @@
-package com.stagedeck.controller.data
+package com.stagedeck.agasty.data
 
 import android.content.Context
 import android.net.Uri
@@ -161,13 +161,13 @@ object ScriptPromptTemplate {
 
         return """
             You are an expert presentation coach. I am attaching my presentation slides (PPT/PDF).
-            Generate an optimized presenter script ready for StageDeck (a mobile stage remote with full-screen notes and earphone Text-to-Speech cues).
+            Generate an optimized presenter script ready for Presentation Deck (a mobile stage remote with full-screen notes and earphone Text-to-Speech cues).
 
             Deck details:
             $slideLine
             $pacingLine
 
-            STRICT OUTPUT RULES (required for automatic StageDeck slide import):
+            STRICT OUTPUT RULES (required for automatic Presentation Deck slide import):
             1. Output ONLY plain text, starting each slide with `Slide X:` on its own line (for example: `Slide 1:`, `Slide 2:`, `Slide 3:`).
             2. Do NOT include intro text, closing chatter, markdown formatting (`**`, `*`, `#`), bullet symbols, tables, URLs, hashtags, or emojis — they read poorly through Text-to-Speech earphones.
             3. Write in natural, conversational spoken English using short, clear sentences with commas and periods for breathing pauses.

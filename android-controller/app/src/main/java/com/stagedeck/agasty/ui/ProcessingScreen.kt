@@ -1,4 +1,4 @@
-package com.stagedeck.controller.ui
+package com.stagedeck.agasty.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -17,9 +17,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.stagedeck.controller.ui.theme.StageEmerald
-import com.stagedeck.controller.ui.theme.StageSurfaceElevated
-import com.stagedeck.controller.ui.theme.StageTextSecondary
+import com.stagedeck.agasty.ui.theme.StageEmerald
+import com.stagedeck.agasty.ui.theme.StageSurfaceElevated
+import com.stagedeck.agasty.ui.theme.StageTextSecondary
 
 @Composable
 fun ProcessingScreen(processing: StageScreen.Processing) {

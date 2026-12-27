@@ -1,4 +1,4 @@
-package com.stagedeck.controller.data
+package com.stagedeck.agasty.data
 
 import org.junit.Assert.assertEquals
 import org.junit.Test
