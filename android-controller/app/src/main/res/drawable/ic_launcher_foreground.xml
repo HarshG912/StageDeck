@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Slide screen fill -->
+    <path
+        android:fillColor="#18181F"
+        android:pathData="M29,35 H79 A5,5 0 0 1 84,40 V65 A5,5 0 0 1 79,70 H29 A5,5 0 0 1 24,65 V40 A5,5 0 0 1 29,35 Z"
+        android:strokeColor="#52525B"
+        android:strokeWidth="3" />
+
+    <!-- Stage stand -->
+    <path
+        android:pathData="M54,70 V78 M40,79 H68"
+        android:strokeColor="#71717A"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+
+    <!-- Emerald Play / Advance Chevron -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M47,44 L64,52.5 L47,61 Z"
+        android:strokeColor="#34D399"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Wireless broadcast arcs -->
+    <path
+        android:pathData="M73,28 A8,8 0 0 1 81,36"
+        android:strokeColor="#34D399"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
+    <path
+        android:pathData="M73,22 A14,14 0 0 1 87,36"
+        android:strokeAlpha="0.7"
+        android:strokeColor="#10B981"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
+</vector>

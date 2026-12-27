@@ -1,0 +1,7 @@
+project_id = "stagedeck"
+
+[functions.end-session]
+verify_jwt = false
+
+[functions.get-slide-urls]
+verify_jwt = false

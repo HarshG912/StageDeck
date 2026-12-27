@@ -1,0 +1,21 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+local.properties
+!local.properties.example
+
+# Web Viewer
+web-viewer/node_modules/
+web-viewer/dist/
+*.tsbuildinfo
+
+# Android
+android-controller/.gradle/
+android-controller/**/build/
+android-controller/.idea/
+android-controller/*.iml
+
+# Supabase
+supabase/.temp/
+supabase/.branches/
